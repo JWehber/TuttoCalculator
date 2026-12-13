@@ -1,0 +1,16 @@
+{
+  "name":"Tutto Calculator",
+  "short_name":"Tutto",
+  "description":"Der digitale Spielzettel für Tutto",
+  "lang":"de",
+  "id":"./",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#063d31",
+  "theme_color":"#063d31",
+  "icons":[
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
